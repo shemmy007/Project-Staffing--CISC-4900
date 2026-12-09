@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: ops-pacing-db
+    environment:
+      POSTGRES_DB: ops_pacing
+      POSTGRES_USER: ops_user
+      POSTGRES_PASSWORD: ops_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+volumes:
+  pgdata:
