@@ -4,7 +4,10 @@ import type {
   ShiftTickPayload,
 } from '../types/shift';
 
-const API_BASE = 'http://localhost:8080/api/v1/shifts';
+const API_BASE = import.meta.env.DEV
+  ? 'http://localhost:8080/api/v1/shifts'
+  : '/api/v1/shifts';
+
 
 async function handleResponse<T>(res: Response): Promise<T> {
   if (!res.ok) {
