@@ -3,3 +3,8 @@
 .idea/
 backend.zip
 .env
+
+.DS_Store
+.idea/
+backend.zip
+.env
